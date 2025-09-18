@@ -1,0 +1,12 @@
+services:
+  azp-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: azp-agent:linux
+    container_name: azp-agent-linux
+    environment:
+      - AZP_URL=${AZP_URL}
+      - AZP_TOKEN=${AZP_TOKEN}
+      - AZP_POOL=${AZP_POOL}
+      - AZP_AGENT_NAME=${AZP_AGENT_NAME}
